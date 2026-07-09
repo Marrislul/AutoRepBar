@@ -1,0 +1,5 @@
+v1.0.0
+- Initial release
+- Automatically switches watched reputation to most recent rep gain
+- Defers rep bar changes until after combat ends
+- Ignores exalted factions

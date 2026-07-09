@@ -1,0 +1,7 @@
+## Interface: 20506
+## Title: Auto Rep Bar
+## Notes: Automatically switches the watched reputation bar to track your most recent rep gain. Ignores exalted factions and defers changes until after combat.
+## Author: Marris
+## Version: @project-version@
+
+AutoRepBar.lua
