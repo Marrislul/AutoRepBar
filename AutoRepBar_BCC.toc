@@ -1,7 +1,8 @@
 ## Interface: 20506
 ## Title: Auto Rep Bar
-## Notes: Automatically switches the watched reputation bar to track your most recent rep gain. Ignores exalted factions and defers changes until after combat.
+## Notes: Switches the reputation bar to the faction you last gained reputation with. Waits until combat ends and skips exalted factions.
 ## Author: Marris
 ## Version: @project-version@
+## IconTexture: Interface\AddOns\AutoRepBar\Media\icon
 
 AutoRepBar.lua

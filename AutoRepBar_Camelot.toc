@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Auto Rep Bar
+## Notes: Switches the reputation bar to the faction you last gained reputation with. Waits until combat ends and skips exalted factions.
+## Author: Marris
+## Version: @project-version@
+## IconTexture: Interface\AddOns\AutoRepBar\Media\icon
+
+AutoRepBar.lua

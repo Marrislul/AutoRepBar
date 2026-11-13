@@ -1,5 +1,4 @@
-v1.0.0
-- Initial release
-- Automatically switches watched reputation to most recent rep gain
-- Defers rep bar changes until after combat ends
-- Ignores exalted factions
+v1.1.0
+- WoW Forever support
+- When one kill or quest gives reputation with several factions, the bar keeps its faction if that one gained too, otherwise it shows the biggest gain
+- Finds factions inside collapsed sub-headers too
